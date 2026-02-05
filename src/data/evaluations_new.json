@@ -1,0 +1,47 @@
+[
+  {
+    "candidate_id": 1,
+    "crisis_management_score": 95.6,
+    "crisis_management_feedback": "Demonstrates solid crisis response capabilities with relevant certifications and hands-on experience.",
+    "sustainability_score": 95.35,
+    "sustainability_feedback": "Demonstrates passion for sustainability with track record of green initiatives.",
+    "team_motivation_score": 93.96,
+    "team_motivation_feedback": "Strong interpersonal skills with track record of improving team performance and morale."
+  },
+  {
+    "candidate_id": 2,
+    "crisis_management_score": 69.09,
+    "crisis_management_feedback": "Excellent risk assessment skills backed by industry certifications and proven track record.",
+    "sustainability_score": 69.29,
+    "sustainability_feedback": "Demonstrates passion for sustainability with track record of green initiatives.",
+    "team_motivation_score": 71.31,
+    "team_motivation_feedback": "Strong interpersonal skills with track record of improving team performance and morale."
+  },
+  {
+    "candidate_id": 3,
+    "crisis_management_score": 100,
+    "crisis_management_feedback": "Proven ability to handle production emergencies with calm and strategic approach.",
+    "sustainability_score": 100,
+    "sustainability_feedback": "Strong commitment to sustainability with relevant certifications and practical implementation experience.",
+    "team_motivation_score": 100,
+    "team_motivation_feedback": "Effective communicator with experience managing diverse production teams successfully."
+  },
+  {
+    "candidate_id": 4,
+    "crisis_management_score": 100,
+    "crisis_management_feedback": "Good emergency response foundation with room for advanced crisis management training.",
+    "sustainability_score": 100,
+    "sustainability_feedback": "Demonstrates passion for sustainability with track record of green initiatives.",
+    "team_motivation_score": 100,
+    "team_motivation_feedback": "Proven leadership abilities with focus on team development and employee engagement."
+  },
+  {
+    "candidate_id": 5,
+    "crisis_management_score": 100,
+    "crisis_management_feedback": "Proven ability to handle production emergencies with calm and strategic approach.",
+    "sustainability_score": 100,
+    "sustainability_feedback": "Excellent knowledge of ISO 14001 standards and environmental compliance requirements.",
+    "team_motivation_score": 100,
+    "team_motivation_feedback": "Effective communicator with experience managing diverse production teams successfully."
+  }
+]
